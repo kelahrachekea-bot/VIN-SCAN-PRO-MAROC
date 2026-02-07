@@ -1,0 +1,26 @@
+
+{
+  "functions": {
+    "api/analyze-vin.ts": {
+      "maxDuration": 60
+    },
+    "api/analyze-vin-alternative.ts": {
+      "maxDuration": 60
+    },
+    "api/suggest-crop.ts": {
+      "maxDuration": 60
+    }
+  },
+  "version": 2,
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/(api/.*)",
+      "destination": "/$1"
+    },
+    {
+      "source": "/((?!api/|sw.js|manifest.json|.well-known/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
